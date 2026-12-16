@@ -519,7 +519,8 @@
     <button class="btn-word" id="btn-asistencia" style="background:#00695c">🧑‍🔧 Asistencia</button>
     <button class="btn-word" id="btn-control-equipos" style="background:#e65100">🚜 Control Equipos</button>
     <button class="btn-word" id="btn-partes-diarios" style="background:#4f46e5">📋 Partes Vibrador</button>
-    <button class="btn-word" id="btn-partes-apisonador" style="background:#0284c7">🚜 Partes Apisonador</button>
+    <button class="btn-word" id="btn-partes-apisonador" style="background:#0284c7">🚜 Partes Apisonador</button>
+    <button class="btn-word" id="btn-partes-balde" style="background:#0891b2">💧 Partes Balde</button>
   </div>
 </header>
 
@@ -3439,6 +3440,13 @@ const btnPartesApisonador = document.getElementById('btn-partes-apisonador');
 if (btnPartesApisonador) {
   btnPartesApisonador.addEventListener('click', () => {
     window.open('partes_apisonador.html', '_blank');
+  });
+}
+
+const btnPartesBalde = document.getElementById('btn-partes-balde');
+if (btnPartesBalde) {
+  btnPartesBalde.addEventListener('click', () => {
+    window.open('partes_balde.html', '_blank');
   });
 }
 
