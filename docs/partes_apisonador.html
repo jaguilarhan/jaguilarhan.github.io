@@ -500,6 +500,7 @@
       <span style="font-weight: 700; color: #facc15;">🚜 Orden de Servicio (Apisonador):</span>
       <select id="selOrdenServicio" onchange="cambiarOrdenServicio(this.value)" style="font-weight: 700; background: #0f172a; border: 1.5px solid #38bdf8; color: #38bdf8; padding: 4px 10px; border-radius: 4px; cursor: pointer;">
         <option value="OS_1620">O/S 1620 - ALQUILER DE APISONADOR (13 Partes | 60.00 HM - Abr/Jun 2026)</option>
+        <option value="OS_1620_V2">O/S 1620 (V2 - Rebaja 28.00 HM) - ALQUILER DE APISONADOR (6 Partes | 04, 08 y 12 May 2026)</option>
         <option value="OS_5494" selected>O/S 5494 (V1 - 31 Días) - ALQUILER DE APISONADOR VIBRATORIO BAILARINA (48 Partes | 150.00 HM - Set/Oct 2026)</option>
         <option value="OS_5494_V2">O/S 5494 (V2 - Solo 24 Días en Plazo) - ALQUILER DE APISONADOR BAILARINA (42 Partes | 150.00 HM - 03/09 al 29/10)</option>
       </select>
@@ -1413,6 +1414,256 @@ const DEFAULT_PARTES_APISONADOR_1620 = [
     "t_t_tot": "2.50",
     "t_tot_hm": "7.00",
     "trabajos_texto": "• Habiéndose culminado la compactación de la cuarta capa en la actividad anterior, se ejecutó el relleno y compactación de la quinta capa de material de relleno estructural con apisonador vibratorio BAILARINA en el tercer nivel hasta alcanzar el nivel N+5.00 m, con espesor de 0.25 m (Área intervenida: 23.12 m², volumen suelto: 8.09 m³, volumen compactado: 5.78 m³).\n• Asimismo, se realizó el relleno del área de la sala de balanzas desde N+5.00 m hasta N+5.30 m (altura: 0.30 m), con compactación a humedad controlada conforme a especificaciones."
+  }
+];
+
+// VERSIÓN 2 REBAJA VALIDADA CON INSPECCIÓN: O/S 1620 (SIAF 3018) - 28.00 HM EN 3 JORNADAS (6 PARTES | 04/05, 08/05 Y 12/05/2026)
+const DEFAULT_PARTES_APISONADOR_1620_V2 = [
+  {
+    "id": 1,
+    "num": "01",
+    "fecha": "04/05/2026",
+    "dia": "Lunes",
+    "unidad": "APISONADOR VIBRATORIO BAILARINA N° 1",
+    "placa": "S/P",
+    "equipo_nombre": "APISONADOR VIBRATORIO BAILARINA N° 1",
+    "equipo_codigo": "EQ-API-01",
+    "equipo_marca": "HONDA / MIKASA",
+    "equipo_modelo": "MTX-70",
+    "equipo_serie": "API-2026-01",
+    "operador": "ANGEL JUAN COLANA APAZA - OFICIAL FIERRERO",
+    "residente": "ARQ. LUIS JAVIER HUANCA BARRANTES",
+    "inspector": "ARQ. MARCO ANTONIO RAMIREZ LUQUE",
+    "h_ini": "-",
+    "h_fin": "-",
+    "h_tot": "-",
+    "km_ini": "-",
+    "km_fin": "-",
+    "km_tot": "-",
+    "m_ini": "08:30",
+    "m_fin": "11:30",
+    "m_hrs": "3.00",
+    "t_ini": "13:00",
+    "t_fin": "16:00",
+    "t_hrs": "3.00",
+    "total_hm": "6.00",
+    "gasolina": "0.95",
+    "vale": "-",
+    "comb_gl": "0.95",
+    "nro_vale": "-",
+    "t_m_ini": "08:30",
+    "t_m_fin": "11:30",
+    "t_m_tot": "3.00",
+    "t_t_ini": "13:00",
+    "t_t_fin": "16:00",
+    "t_t_tot": "3.00",
+    "t_tot_hm": "6.00",
+    "trabajos_texto": "• Inicio de relleno y compactación mecánica en el 2do Nivel, franja ejes D-E entre 1-2-3 (área total intervenida: 15.45 m²), asignando el Apisonador N° 1 al frente Eje 1-2 / D-E correspondiente al ambiente de Cuarto de Limpieza y Descarte de Materiales (Asiento Residente N° 211 / Inspección 04/05/2026).\n• Compactación por capas de 20 cm de espesor con apisonador vibratorio tipo canguro, humedad óptima controlada y 4 a 6 pasadas traslapadas, consolidando perímetros contra sobrecimientos y muros."
+  },
+  {
+    "id": 2,
+    "num": "02",
+    "fecha": "04/05/2026",
+    "dia": "Lunes",
+    "unidad": "APISONADOR VIBRATORIO BAILARINA N° 2",
+    "placa": "S/P",
+    "equipo_nombre": "APISONADOR VIBRATORIO BAILARINA N° 2",
+    "equipo_codigo": "EQ-API-02",
+    "equipo_marca": "HONDA / MIKASA",
+    "equipo_modelo": "MTX-70",
+    "equipo_serie": "API-2026-02",
+    "operador": "FLORENCIO MUSAJA PEREZ - OPERARIO ALBAÑIL",
+    "residente": "ARQ. LUIS JAVIER HUANCA BARRANTES",
+    "inspector": "ARQ. MARCO ANTONIO RAMIREZ LUQUE",
+    "h_ini": "-",
+    "h_fin": "-",
+    "h_tot": "-",
+    "km_ini": "-",
+    "km_fin": "-",
+    "km_tot": "-",
+    "m_ini": "08:30",
+    "m_fin": "11:30",
+    "m_hrs": "3.00",
+    "t_ini": "13:00",
+    "t_fin": "16:00",
+    "t_hrs": "3.00",
+    "total_hm": "6.00",
+    "gasolina": "0.95",
+    "vale": "-",
+    "comb_gl": "0.95",
+    "nro_vale": "-",
+    "t_m_ini": "08:30",
+    "t_m_fin": "11:30",
+    "t_m_tot": "3.00",
+    "t_t_ini": "13:00",
+    "t_t_fin": "16:00",
+    "t_t_tot": "3.00",
+    "t_tot_hm": "6.00",
+    "trabajos_texto": "• Relleno y compactación mecánica simultánea en el 2do Nivel, franja ejes D-E entre 1-2-3 (sector total: 15.45 m²), operando el Apisonador N° 2 en el frente Eje 2-3 / D-E correspondiente al área de Lockers y Servicios Higiénicos de Damas y Varones (Asiento Residente N° 211 / Inspección 04/05/2026).\n• Ejecución progresiva en capas de 20 cm con humedad controlada y 4 a 6 pasadas por capa hasta uniformizar el nivel requerido, manteniendo traslape con el frente contiguo para evitar deformaciones diferenciales."
+  },
+  {
+    "id": 3,
+    "num": "03",
+    "fecha": "08/05/2026",
+    "dia": "Viernes",
+    "unidad": "APISONADOR VIBRATORIO BAILARINA N° 1",
+    "placa": "S/P",
+    "equipo_nombre": "APISONADOR VIBRATORIO BAILARINA N° 1",
+    "equipo_codigo": "EQ-API-01",
+    "equipo_marca": "HONDA / MIKASA",
+    "equipo_modelo": "MTX-70",
+    "equipo_serie": "API-2026-01",
+    "operador": "ANGEL JUAN COLANA APAZA - OFICIAL FIERRERO",
+    "residente": "ARQ. LUIS JAVIER HUANCA BARRANTES",
+    "inspector": "ARQ. MARCO ANTONIO RAMIREZ LUQUE",
+    "h_ini": "-",
+    "h_fin": "-",
+    "h_tot": "-",
+    "km_ini": "-",
+    "km_fin": "-",
+    "km_tot": "-",
+    "m_ini": "08:30",
+    "m_fin": "10:30",
+    "m_hrs": "2.00",
+    "t_ini": "---",
+    "t_fin": "---",
+    "t_hrs": "0.00",
+    "total_hm": "2.00",
+    "gasolina": "0.30",
+    "vale": "-",
+    "comb_gl": "0.30",
+    "nro_vale": "-",
+    "t_m_ini": "08:30",
+    "t_m_fin": "10:30",
+    "t_m_tot": "2.00",
+    "t_t_ini": "---",
+    "t_t_fin": "---",
+    "t_t_tot": "0.00",
+    "t_tot_hm": "2.00",
+    "trabajos_texto": "• Compactación mecánica y uniformización de la sub-base de apoyo en el 3er Nivel, franja entre el muro existente y el muro de contención MC-1 en los ejes 1-2-3, realizada inmediatamente después del colocado del impermeabilizante asfáltico RC en el paramento de MC-1 (45.00 m²) previo a las labores de relleno y compactación (Asiento Residente N° 218).\n• Asentamiento y nivelación fina de la plataforma para eliminar ondulaciones y lograr una superficie plana, firme y estable apta para recibir el vaciado de 7.905 m³ de suelo cemento."
+  },
+  {
+    "id": 4,
+    "num": "04",
+    "fecha": "08/05/2026",
+    "dia": "Viernes",
+    "unidad": "APISONADOR VIBRATORIO BAILARINA N° 2",
+    "placa": "S/P",
+    "equipo_nombre": "APISONADOR VIBRATORIO BAILARINA N° 2",
+    "equipo_codigo": "EQ-API-02",
+    "equipo_marca": "HONDA / MIKASA",
+    "equipo_modelo": "MTX-70",
+    "equipo_serie": "API-2026-02",
+    "operador": "FLORENCIO MUSAJA PEREZ - OPERARIO ALBAÑIL",
+    "residente": "ARQ. LUIS JAVIER HUANCA BARRANTES",
+    "inspector": "ARQ. MARCO ANTONIO RAMIREZ LUQUE",
+    "h_ini": "-",
+    "h_fin": "-",
+    "h_tot": "-",
+    "km_ini": "-",
+    "km_fin": "-",
+    "km_tot": "-",
+    "m_ini": "08:30",
+    "m_fin": "10:30",
+    "m_hrs": "2.00",
+    "t_ini": "---",
+    "t_fin": "---",
+    "t_hrs": "0.00",
+    "total_hm": "2.00",
+    "gasolina": "0.30",
+    "vale": "-",
+    "comb_gl": "0.30",
+    "nro_vale": "-",
+    "t_m_ini": "08:30",
+    "t_m_fin": "10:30",
+    "t_m_tot": "2.00",
+    "t_t_ini": "---",
+    "t_t_fin": "---",
+    "t_t_tot": "0.00",
+    "t_tot_hm": "2.00",
+    "trabajos_texto": "• Compactación de asentamiento y perfilado mecánico complementario en el 3er Nivel, entre muro existente y muro MC-1 (ejes 1-2-3), resguardando la película impermeabilizante RC aplicada previamente en el muro MC-1 (45.00 m²) contra humedad y vibración de borde antes de la consolidación del lecho (Asiento Residente N° 218).\n• Regulado de humedad y pasadas de uniformización en zanja de confinamiento hasta garantizar rasante plana y densidad homogénea previa al vaciado de 7.905 m³ de suelo cemento."
+  },
+  {
+    "id": 5,
+    "num": "05",
+    "fecha": "12/05/2026",
+    "dia": "Martes",
+    "unidad": "APISONADOR VIBRATORIO BAILARINA N° 1",
+    "placa": "S/P",
+    "equipo_nombre": "APISONADOR VIBRATORIO BAILARINA N° 1",
+    "equipo_codigo": "EQ-API-01",
+    "equipo_marca": "HONDA / MIKASA",
+    "equipo_modelo": "MTX-70",
+    "equipo_serie": "API-2026-01",
+    "operador": "ANGEL JUAN COLANA APAZA - OFICIAL FIERRERO",
+    "residente": "ARQ. LUIS JAVIER HUANCA BARRANTES",
+    "inspector": "ARQ. MARCO ANTONIO RAMIREZ LUQUE",
+    "h_ini": "-",
+    "h_fin": "-",
+    "h_tot": "-",
+    "km_ini": "-",
+    "km_fin": "-",
+    "km_tot": "-",
+    "m_ini": "08:30",
+    "m_fin": "11:30",
+    "m_hrs": "3.00",
+    "t_ini": "13:00",
+    "t_fin": "16:00",
+    "t_hrs": "3.00",
+    "total_hm": "6.00",
+    "gasolina": "1.00",
+    "vale": "-",
+    "comb_gl": "1.00",
+    "nro_vale": "-",
+    "t_m_ini": "08:30",
+    "t_m_fin": "11:30",
+    "t_m_tot": "3.00",
+    "t_t_ini": "13:00",
+    "t_t_fin": "16:00",
+    "t_t_tot": "3.00",
+    "t_tot_hm": "6.00",
+    "trabajos_texto": "• Relleno y compactación mecánica con material de base granular correspondiente a la primera capa (e = 20 cm compactado) en el 3er Nivel — frente Sala de Análisis de Calidad de Aire (ejes 2-3 / E-E'-F), integrando el paño total intervenido de 31.25 m² junto a la Sala de Balanzas (Asiento N° 221 / Base granular almacén 12/05).\n• Tendido uniforme, riego con humedad óptima controlada y pasadas cruzadas con apisonador vibratorio tipo canguro hasta obtener una superficie densa, firme y nivelada."
+  },
+  {
+    "id": 6,
+    "num": "06",
+    "fecha": "12/05/2026",
+    "dia": "Martes",
+    "unidad": "APISONADOR VIBRATORIO BAILARINA N° 2",
+    "placa": "S/P",
+    "equipo_nombre": "APISONADOR VIBRATORIO BAILARINA N° 2",
+    "equipo_codigo": "EQ-API-02",
+    "equipo_marca": "HONDA / MIKASA",
+    "equipo_modelo": "MTX-70",
+    "equipo_serie": "API-2026-02",
+    "operador": "FLORENCIO MUSAJA PEREZ - OPERARIO ALBAÑIL",
+    "residente": "ARQ. LUIS JAVIER HUANCA BARRANTES",
+    "inspector": "ARQ. MARCO ANTONIO RAMIREZ LUQUE",
+    "h_ini": "-",
+    "h_fin": "-",
+    "h_tot": "-",
+    "km_ini": "-",
+    "km_fin": "-",
+    "km_tot": "-",
+    "m_ini": "08:30",
+    "m_fin": "11:30",
+    "m_hrs": "3.00",
+    "t_ini": "13:00",
+    "t_fin": "16:00",
+    "t_hrs": "3.00",
+    "total_hm": "6.00",
+    "gasolina": "1.00",
+    "vale": "-",
+    "comb_gl": "1.00",
+    "nro_vale": "-",
+    "t_m_ini": "08:30",
+    "t_m_fin": "11:30",
+    "t_m_tot": "3.00",
+    "t_t_ini": "13:00",
+    "t_t_fin": "16:00",
+    "t_t_tot": "3.00",
+    "t_tot_hm": "6.00",
+    "trabajos_texto": "• Relleno y compactación mecánica en paralelo con material de base granular en la primera capa (e = 20 cm compactado) en el 3er Nivel — frente Sala de Balanzas (ejes 1-2 / E-E'-F), completando la cobertura del sector de 31.25 m² junto a la Sala de Análisis de Calidad de Aire (Asiento N° 221 / Base granular almacén 12/05).\n• Compactación continua con traslape en encuentro entre ambientes y perímetro de muros bajo humedad controlada, dejando conformada y liberada la primera capa de base."
   }
 ];
 
@@ -5131,7 +5382,8 @@ document.addEventListener('DOMContentLoaded', () => {
   cargarDatalistOperadores();
   const params = new URLSearchParams(window.location.search);
   const osParam = params.get('os');
-  if (osParam === '1620') ordenActiva = 'OS_1620';
+  if (osParam === '1620v2' || osParam === '1620_v2') ordenActiva = 'OS_1620_V2';
+  else if (osParam === '1620') ordenActiva = 'OS_1620';
   else if (osParam === '5494v2' || osParam === '5494_v2') ordenActiva = 'OS_5494_V2';
   else if (osParam === '5494') ordenActiva = 'OS_5494';
   cargarPartes();
@@ -5149,7 +5401,7 @@ function cargarDatalistOperadores() {
 }
 
 function cambiarOrdenServicio(nuevaOS) {
-  if (nuevaOS !== 'OS_1620' && nuevaOS !== 'OS_5494' && nuevaOS !== 'OS_5494_V2') return;
+  if (nuevaOS !== 'OS_1620' && nuevaOS !== 'OS_1620_V2' && nuevaOS !== 'OS_5494' && nuevaOS !== 'OS_5494_V2') return;
   ordenActiva = nuevaOS;
   localStorage.setItem('workea_partes_apisonador_os_activa', nuevaOS);
   const sel = document.getElementById('selOrdenServicio');
@@ -5163,6 +5415,8 @@ function actualizarHeaderOS() {
   if (tit) {
     if (ordenActiva === 'OS_1620') {
       tit.innerText = 'WORKEA - Partes Diarios de Trabajo (Apisonador - O/S 1620)';
+    } else if (ordenActiva === 'OS_1620_V2') {
+      tit.innerText = 'WORKEA - Partes Diarios de Trabajo (Apisonador - O/S 1620 V2 | Rebaja 28.00 HM)';
     } else if (ordenActiva === 'OS_5494_V2') {
       tit.innerText = 'WORKEA - Partes Diarios de Trabajo (Apisonador Bailarina - O/S 5494 V2 | 24 Días en Plazo)';
     } else {
@@ -5173,12 +5427,14 @@ function actualizarHeaderOS() {
 
 function getStorageKey() {
   if (ordenActiva === 'OS_1620') return 'workea_partes_diarios_apisonador_1620_v2';
+  if (ordenActiva === 'OS_1620_V2') return 'workea_partes_diarios_apisonador_1620_v2_rebaja_28hm';
   if (ordenActiva === 'OS_5494_V2') return 'workea_partes_diarios_apisonador_5494_v2_solo_plazo_v2';
   return 'workea_partes_diarios_apisonador_5494_v2';
 }
 
 function getDefaultPartes() {
   if (ordenActiva === 'OS_1620') return DEFAULT_PARTES_APISONADOR_1620;
+  if (ordenActiva === 'OS_1620_V2') return DEFAULT_PARTES_APISONADOR_1620_V2;
   if (ordenActiva === 'OS_5494_V2') return DEFAULT_PARTES_APISONADOR_5494_V2;
   return DEFAULT_PARTES_APISONADOR_5494;
 }
@@ -5188,6 +5444,9 @@ function validarVersionPartes(arr) {
   if (ordenActiva === 'OS_1620') {
     return arr.length === 13 && arr[0].fecha === '07/04/2026';
   }
+  if (ordenActiva === 'OS_1620_V2') {
+    return arr.length === 6 && arr[0].fecha === '04/05/2026' && arr[arr.length - 1].fecha === '12/05/2026';
+  }
   if (ordenActiva === 'OS_5494_V2') {
     return arr.length === 42 && arr[0].fecha === '03/09/2026' && arr[arr.length - 1].fecha === '29/10/2026';
   }
@@ -5196,7 +5455,7 @@ function validarVersionPartes(arr) {
 
 function cargarPartes() {
   const osGuardada = localStorage.getItem('workea_partes_apisonador_os_activa');
-  if (osGuardada === 'OS_1620' || osGuardada === 'OS_5494' || osGuardada === 'OS_5494_V2') {
+  if (osGuardada === 'OS_1620' || osGuardada === 'OS_1620_V2' || osGuardada === 'OS_5494' || osGuardada === 'OS_5494_V2') {
     const params = new URLSearchParams(window.location.search);
     if (!params.get('os')) ordenActiva = osGuardada;
   }
@@ -5713,6 +5972,9 @@ function restablecerOriginales() {
   if (ordenActiva === 'OS_1620') {
     osLabel = 'O/S 1620';
     nombreEquipo = 'Apisonador O/S 1620 (13 Partes, 60.00 HM)';
+  } else if (ordenActiva === 'OS_1620_V2') {
+    osLabel = 'O/S 1620 V2';
+    nombreEquipo = 'Apisonador O/S 1620 V2 Rebaja (6 Partes, 28.00 HM)';
   } else if (ordenActiva === 'OS_5494_V2') {
     osLabel = 'O/S 5494 V2';
     nombreEquipo = 'Apisonador Bailarina O/S 5494 V2 (42 Partes, 150.00 HM)';
